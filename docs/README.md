@@ -1,3 +1,5 @@
+a static front end web app via GCP
+
 production app:
 
 GCP IP Address: 
