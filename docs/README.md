@@ -1,5 +1,5 @@
 
 
-[repo] (https://github.com/Samhiggins024/refactored-memory-echo-lab)
+GitHub Repository: https://github.com/Samhiggins024/refactored-memory-echo-lab
+GitHub Profile: https://github.com/Samhiggins024
 
-by [sam](https://github.com/Samhiggins024)
