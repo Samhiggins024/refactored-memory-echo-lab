@@ -1,8 +1,8 @@
 a static front end web app via GCP
 
-production app:
+production app: sam.barrycumbie.com
 
-GCP IP Address: 
+GCP IP Address: 104.154.202.72
 
 GitHub Repository: https://github.com/Samhiggins024/refactored-memory-echo-lab
 
