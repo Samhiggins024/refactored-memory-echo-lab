@@ -1,6 +1,6 @@
 a static front end web app via GCP
 
-production app: sam.barrycumbie.com
+production app: [https://sam.barrycumbie.com](https://sam.barrycumbie.com)
 
 GCP IP Address: 104.154.202.72
 
